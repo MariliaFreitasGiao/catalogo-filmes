@@ -1,0 +1,180 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página com fundo pipoca fixo e paleta escura */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #1c1c1c url('imagens/fundo-pipoca.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #111;
+  padding: 20px 40px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.5);
+}
+
+.logo {
+  font-size: 2rem;
+  color: #ffd700;
+  font-weight: bold;
+}
+
+/* Introdução */
+.intro {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.intro h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #ffd700;
+}
+
+.intro p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #eee;
+}
+
+/* Barra de pesquisa */
+.pesquisa {
+  padding: 20px;
+  text-align: center;
+}
+
+#searchInput {
+  padding: 12px 20px;
+  width: 60%;
+  max-width: 400px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+/* Box fixo no canto superior esquerdo para o filme pesquisado */
+.resultado-busca {
+  position: fixed;
+  top: 80px;
+  left: 20px;
+  background: rgba(255, 215, 0, 0.9);
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  max-width: 300px;
+  z-index: 1000;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.resultado-busca.mostrar {
+  visibility: visible;
+  opacity: 1;
+}
+
+.resultado-busca img {
+  width: 60px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.resultado-busca .info {
+  color: #111;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* Conteúdo principal */
+main {
+  padding: 40px 20px;
+  flex: 1;
+}
+
+/* Título da seção filmes */
+.filmes h2 {
+  text-align: center;
+  color: #ffd700;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+/* Grid responsivo de cards */
+.grid-filmes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-content: center; /* Adiciona esta linha */
+}
+
+.card {
+  width: 100%;
+  max-width: 320px; /* Adiciona este limite de largura */
+}
+
+
+
+/* Card individual */
+.card {
+  background-color: #fefefe;
+  color: #111;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Imagem do filme */
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Informações textuais */
+.card .info {
+  padding: 20px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #b03a2e;
+}
+
+.card p {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+/* Rodapé */
+footer {
+  background-color: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
